@@ -3,7 +3,7 @@ package main
 import (
 	"os"
 
-	"github.com/snonux/goprecords/internal/cli"
+	"git.buetow.org/goprecords/internal/cli"
 )
 
 func main() {

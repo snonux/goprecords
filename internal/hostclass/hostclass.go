@@ -14,7 +14,7 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/snonux/goprecords/internal/recordsdir"
+	"git.buetow.org/goprecords/internal/recordsdir"
 )
 
 // Ext is the file name extension of a host classification file.

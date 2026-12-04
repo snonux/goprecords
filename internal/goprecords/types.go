@@ -6,7 +6,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/snonux/goprecords/internal/hostclass"
+	"git.buetow.org/goprecords/internal/hostclass"
 )
 
 const (

@@ -5,8 +5,8 @@ import (
 	"database/sql"
 	"fmt"
 
-	"github.com/snonux/goprecords/internal/hostclass"
-	"github.com/snonux/goprecords/internal/storage"
+	"git.buetow.org/goprecords/internal/hostclass"
+	"git.buetow.org/goprecords/internal/storage"
 )
 
 // LoadAggregates reads all rows from the DB and builds Aggregates (same shape as file-based aggregation).

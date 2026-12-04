@@ -7,8 +7,8 @@ import (
 	"os"
 	"sort"
 
-	"github.com/snonux/goprecords/internal/hostclass"
-	"github.com/snonux/goprecords/internal/storage"
+	"git.buetow.org/goprecords/internal/hostclass"
+	"git.buetow.org/goprecords/internal/storage"
 )
 
 func runClassify(args []string) error {

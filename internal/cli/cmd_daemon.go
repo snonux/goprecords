@@ -9,7 +9,7 @@ import (
 	"os/signal"
 	"syscall"
 
-	"github.com/snonux/goprecords/internal/daemon"
+	"git.buetow.org/goprecords/internal/daemon"
 )
 
 func defaultListenFromEnv() string {

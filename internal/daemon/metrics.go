@@ -9,8 +9,8 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/snonux/goprecords/internal/recordsdir"
-	"github.com/snonux/goprecords/internal/storage"
+	"git.buetow.org/goprecords/internal/recordsdir"
+	"git.buetow.org/goprecords/internal/storage"
 )
 
 func metricsHandler(statsDir, dbPath string) http.HandlerFunc {

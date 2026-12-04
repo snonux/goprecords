@@ -6,7 +6,7 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/snonux/goprecords/internal/authkeys"
+	"git.buetow.org/goprecords/internal/authkeys"
 )
 
 func runCreateClientKey(hostname string, args []string) error {

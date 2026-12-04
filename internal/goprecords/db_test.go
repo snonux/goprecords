@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/snonux/goprecords/internal/storage"
+	"git.buetow.org/goprecords/internal/storage"
 )
 
 func TestLoadAggregates(t *testing.T) {

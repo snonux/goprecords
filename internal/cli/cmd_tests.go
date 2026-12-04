@@ -1,6 +1,6 @@
 package cli
 
-import "github.com/snonux/goprecords/internal/goprecords"
+import "git.buetow.org/goprecords/internal/goprecords"
 
 func runTests() error {
 	return goprecords.RunIntegrationTests("./fixtures")

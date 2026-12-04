@@ -7,7 +7,7 @@ import (
 	"os"
 	"time"
 
-	"github.com/snonux/goprecords/internal/storage"
+	"git.buetow.org/goprecords/internal/storage"
 )
 
 func runExclude(args []string) error {

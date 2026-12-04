@@ -10,7 +10,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/snonux/goprecords/internal/storage"
+	"git.buetow.org/goprecords/internal/storage"
 )
 
 func TestMetricsEndpointEmpty(t *testing.T) {

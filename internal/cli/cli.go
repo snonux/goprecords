@@ -3,7 +3,7 @@ package cli
 import (
 	"fmt"
 
-	"github.com/snonux/goprecords/internal/version"
+	"git.buetow.org/goprecords/internal/version"
 )
 
 func Execute(args []string) error {

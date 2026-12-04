@@ -8,7 +8,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/snonux/goprecords/internal/version"
+	"git.buetow.org/goprecords/internal/version"
 )
 
 func moduleRoot(t *testing.T) string {

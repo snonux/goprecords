@@ -5,7 +5,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/snonux/goprecords/internal/storage"
+	"git.buetow.org/goprecords/internal/storage"
 )
 
 func TestTestImportExportOnDB_createSchemaError(t *testing.T) {

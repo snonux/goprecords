@@ -6,8 +6,8 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/snonux/goprecords/internal/goprecords"
-	"github.com/snonux/goprecords/internal/storage"
+	"git.buetow.org/goprecords/internal/goprecords"
+	"git.buetow.org/goprecords/internal/storage"
 )
 
 func runQuery(args []string) error {

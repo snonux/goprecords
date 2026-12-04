@@ -15,7 +15,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/snonux/goprecords/internal/authkeys"
+	"git.buetow.org/goprecords/internal/authkeys"
 )
 
 type syncBuffer struct {

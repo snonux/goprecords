@@ -6,7 +6,7 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/snonux/goprecords/internal/storage"
+	"git.buetow.org/goprecords/internal/storage"
 )
 
 func runImport(args []string) error {

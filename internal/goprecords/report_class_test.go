@@ -6,7 +6,7 @@ import (
 	"testing"
 	"testing/fstest"
 
-	"github.com/snonux/goprecords/internal/hostclass"
+	"git.buetow.org/goprecords/internal/hostclass"
 )
 
 func classTestAggregates(classes map[string]hostclass.Class) *Aggregates {

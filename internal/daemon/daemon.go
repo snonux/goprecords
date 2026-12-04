@@ -14,8 +14,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/snonux/goprecords/internal/authkeys"
-	"github.com/snonux/goprecords/internal/goprecords"
+	"git.buetow.org/goprecords/internal/authkeys"
+	"git.buetow.org/goprecords/internal/goprecords"
 )
 
 const (

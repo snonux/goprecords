@@ -7,9 +7,9 @@ import (
 	"io/fs"
 	"os"
 
-	"github.com/snonux/goprecords/internal/hostclass"
-	"github.com/snonux/goprecords/internal/recordline"
-	"github.com/snonux/goprecords/internal/recordsdir"
+	"git.buetow.org/goprecords/internal/hostclass"
+	"git.buetow.org/goprecords/internal/recordline"
+	"git.buetow.org/goprecords/internal/recordsdir"
 )
 
 // Aggregates holds all category maps. Host uses HostAggregate; others use Aggregate.

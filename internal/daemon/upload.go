@@ -10,8 +10,8 @@ import (
 	"strings"
 	"syscall"
 
-	"github.com/snonux/goprecords/internal/authkeys"
-	"github.com/snonux/goprecords/internal/hostclass"
+	"git.buetow.org/goprecords/internal/authkeys"
+	"git.buetow.org/goprecords/internal/hostclass"
 )
 
 const maxUploadBytes = 8 << 20
