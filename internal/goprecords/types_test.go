@@ -148,16 +148,25 @@ func TestHostAggregateDowntimeUnderflow(t *testing.T) {
 }
 
 func TestEpochHumanDuration(t *testing.T) {
-	// Unix epoch + 1 year + 2 months + 3 days
-	epoch := Epoch(31536000 + (60 * 24 * 3600) + (3 * 24 * 3600))
-	duration := epoch.HumanDuration()
-
-	if duration == "" {
-		t.Error("expected non-empty duration string")
+	tests := []struct {
+		name string
+		sec  Epoch
+		want string
+	}{
+		{"zero", 0, "0 years, 0 months, 0 days"},
+		{"one second short of a day", Day - 1, "0 years, 0 months, 0 days"},
+		{"one day", Day, "0 years, 0 months, 1 days"},
+		{"one month", 31 * Day, "0 years, 1 months, 0 days"},
+		{"one day short of a year", 364 * Day, "0 years, 11 months, 30 days"},
+		{"one year", 365 * Day, "1 years, 0 months, 0 days"},
+		{"all components", (365 + 31 + 28 + 3) * Day, "1 years, 2 months, 3 days"},
 	}
-	// Should contain years, months, days
-	if !contains(duration, "years") || !contains(duration, "months") || !contains(duration, "days") {
-		t.Errorf("unexpected duration format: %s", duration)
+	for _, tt := range tests {
+		t.Run(tt.name, func(t *testing.T) {
+			if got := tt.sec.HumanDuration(); got != tt.want {
+				t.Errorf("Epoch(%d).HumanDuration() = %q, want %q", tt.sec, got, tt.want)
+			}
+		})
 	}
 }
 
@@ -308,13 +317,4 @@ func TestFormatInt(t *testing.T) {
 			t.Errorf("formatInt(%d) = %q, want %q", tt.n, got, tt.want)
 		}
 	}
-}
-
-func contains(s, substr string) bool {
-	for i := 0; i <= len(s)-len(substr); i++ {
-		if s[i:i+len(substr)] == substr {
-			return true
-		}
-	}
-	return false
 }

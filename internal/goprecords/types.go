@@ -153,11 +153,14 @@ func (f OutputFormat) String() string {
 }
 
 // HumanDuration returns a human-readable duration from epoch (e.g. "1 years, 2 months, 3 days").
+// The elapsed seconds are read as a calendar date, so every component is taken
+// relative to 1970-01-01: calendar months and days count from one, but elapsed
+// ones count from zero.
 func (e Epoch) HumanDuration() string {
 	t := time.Unix(int64(e), 0).UTC()
 	y := t.Year() - 1970
-	m := int(t.Month())
-	d := t.Day()
+	m := int(t.Month()) - 1
+	d := t.Day() - 1
 	return fmt.Sprintf("%d years, %d months, %d days", y, m, d)
 }
 

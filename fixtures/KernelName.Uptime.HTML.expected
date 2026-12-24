@@ -2,7 +2,7 @@
 <p>Uptime is the total uptime of a host over the entire lifespan.</p>
 <table>
 <tr><th>Pos</th><th>KernelName</th><th>Uptime</th></tr>
-<tr><td>1.</td><td> Linux</td><td>19 years, 4 months, 18 days</td></tr>
-<tr><td>2.</td><td> FreeBSD</td><td>9 years, 11 months, 29 days</td></tr>
-<tr><td>3.</td><td> OpenBSD</td><td>3 years, 1 months, 18 days</td></tr>
+<tr><td>1.</td><td> Linux</td><td>19 years, 3 months, 17 days</td></tr>
+<tr><td>2.</td><td> FreeBSD</td><td>9 years, 10 months, 28 days</td></tr>
+<tr><td>3.</td><td> OpenBSD</td><td>3 years, 0 months, 17 days</td></tr>
 </table>

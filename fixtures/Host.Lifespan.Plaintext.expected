@@ -6,7 +6,7 @@ hybrid, U = unknown.
 +-----+----------------+-----+----------------------------+--------------------------+------------------+
 | Pos |           Host | Cls |                   Lifespan |              Last Kernel |          Updated |
 +-----+----------------+-----+----------------------------+--------------------------+------------------+
-|  1. |       dionysus |   U | 8 years, 6 months, 17 days | FreeBSD 13.0-RELEASE-p11 | 2026-03-03 18:29 |
-|  2. |         uranus |   W | 7 years, 2 months, 16 days |    Linux 5.16.14-arch1-1 | 2026-03-03 18:29 |
-|  3. |  alphacentauri |   U | 6 years, 9 months, 13 days |  FreeBSD 11.4-RELEASE-p7 | 2026-03-03 18:29 |
+|  1. |       dionysus |   U | 8 years, 5 months, 16 days | FreeBSD 13.0-RELEASE-p11 | 2026-03-03 18:29 |
+|  2. |         uranus |   W | 7 years, 1 months, 15 days |    Linux 5.16.14-arch1-1 | 2026-03-03 18:29 |
+|  3. |  alphacentauri |   U | 6 years, 8 months, 12 days |  FreeBSD 11.4-RELEASE-p7 | 2026-03-03 18:29 |
 +-----+----------------+-----+----------------------------+--------------------------+------------------+
